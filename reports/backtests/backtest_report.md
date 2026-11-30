@@ -3,7 +3,7 @@
 - **Data Health Score:** `100.0/100`
 - **Warmup Training Period:** `2018-01-01` to `2021-12-31`
 - **Out-of-Sample Walk-Forward Period:** `2022-01-01` to Present
-- **Platt Calibration OOF Brier Score:** Raw `0.2401` -> Calibrated `0.2401` (Brier Skill Score: `0.0395`)
+- **Platt Calibration OOF Brier Score:** Raw `0.2402` -> Calibrated `0.2402` (Brier Skill Score: `0.0393`)
 
 ## 1. Visual Benchmark Comparison Charts (`S&P 500`, `QQQ`, `VGT`, `SMH`, `SOXX`, `AIQ`, `IGV`, `T-Bills`)
 
@@ -25,37 +25,37 @@
 
 | Institutional Gate | Realized Metric | Gate Status |
 | --- | --- | --- |
-| `Gate 1: Modern AI Era Sharpe >= 1.60 (2023-2026)` | 1.72 | PASS |
-| `Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)` | 0.958 | PASS |
+| `Gate 1: Modern AI Era Sharpe >= 1.60 (2023-2026)` | 1.71 | PASS |
+| `Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)` | 0.956 | PASS |
 | `Gate 3: Profit Factor >= 2.00 (Gross Payoff Asymmetry)` | AI: 3.63 ; OOS: 3.41 | PASS |
-| `Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)` | 38.54% | FAIL |
-| `Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)` | 38.54% | PASS |
-| `Gate 5: Full OOS Sharpe >= 1.20 (2022-2026 Full Cycle)` | 1.39 | PASS |
+| `Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)` | 38.55% | FAIL |
+| `Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)` | 38.55% | PASS |
+| `Gate 5: Full OOS Sharpe >= 1.20 (2022-2026 Full Cycle)` | 1.38 | PASS |
 | `Gate 6: 2022 Bear Stress (Ret >= -40%, DD <= 40%, Cash >= 80%)` | Ret: -19.8% ; DD: 20.0% ; Cash: 89.6% | PASS |
-| `Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)` | BSS: 0.0395 ; SR Lift: +0.01 ; Sortino Lift: +0.06 ; CAGR Lift: +5.0% ; DD Red: -5.4% | PASS |
+| `Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)` | BSS: 0.0393 ; SR Lift: +0.00 ; Sortino Lift: +0.05 ; CAGR Lift: +4.5% ; DD Red: -5.4% | PASS |
 
 ### 2.2 Cash Swing Mode (100% Cash / T-Bill Secondary Default)
 
 | Institutional Gate | Realized Metric | Gate Status |
 | --- | --- | --- |
 | `Gate 1: Modern AI Era Sharpe >= 1.50 (2023-2026)` | 1.73 | PASS |
-| `Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)` | 0.960 | PASS |
-| `Gate 3: Profit Factor >= 1.50 (Gross Payoff Asymmetry)` | AI: 3.70 ; OOS: 3.45 | PASS |
-| `Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)` | 36.39% | PASS |
-| `Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)` | 36.39% | PASS |
-| `Gate 5: Full OOS Sharpe >= 1.00 (2022-2026 Full Cycle)` | 1.38 | PASS |
+| `Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)` | 0.961 | PASS |
+| `Gate 3: Profit Factor >= 1.50 (Gross Payoff Asymmetry)` | AI: 3.71 ; OOS: 3.46 | PASS |
+| `Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)` | 36.35% | PASS |
+| `Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)` | 36.35% | PASS |
+| `Gate 5: Full OOS Sharpe >= 1.00 (2022-2026 Full Cycle)` | 1.39 | PASS |
 | `Gate 6: 2022 Bear Stress (Ret >= -25%, DD <= 25%, Cash >= 80%)` | Ret: -19.9% ; DD: 20.1% ; Cash: 89.6% | PASS |
-| `Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)` | BSS: 0.0395 ; SR Lift: +0.06 ; Sortino Lift: +0.10 ; CAGR Lift: +9.8% ; DD Red: -5.4% | PASS |
+| `Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)` | BSS: 0.0393 ; SR Lift: +0.06 ; Sortino Lift: +0.11 ; CAGR Lift: +10.2% ; DD Red: -5.4% | PASS |
 
 ## 3. Full Out-of-Sample Walk-Forward (`2022–2026`)
 
 | Strategy / Benchmark | Total Return (%) | CAGR (%) | Sharpe | Deflated SR Prob | Sortino | Max DD (%) | 100% Cash Days (%) | Trades | Win Rate (%) | Profit Factor | Avg R |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Baseline (SMH Bull Core + Swing) | 796.68 | 56.62 | 1.36 | 0.909 | 1.4 | 33.17 | 27.2 | 96 | 51.0 | 3.33 | 1.51 |
-| ML (SMH Bull Core + Swing) | 903.8 | 60.28 | 1.39 | 0.92 | 1.46 | 38.54 | 26.8 | 96 | 47.9 | 3.41 | 1.57 |
+| ML (SMH Bull Core + Swing) | 893.85 | 59.95 | 1.38 | 0.917 | 1.45 | 38.55 | 26.8 | 95 | 47.4 | 3.41 | 1.58 |
 | Pure Pre-2022 Semi (SMH Bull Core + Swing) | 354.45 | 36.3 | 0.98 | 0.69 | 0.98 | 38.63 | 29.0 | 89 | 52.8 | 2.75 | 1.16 |
 | `Baseline (Adaptive `L_t`)` | 628.87 | 50.12 | 1.32 | 0.894 | 1.38 | 30.95 | 27.2 | 95 | 50.5 | 3.37 | 1.48 |
-| ML (LightGBM + Platt) | 803.57 | 56.87 | 1.38 | 0.92 | 1.48 | 36.39 | 26.8 | 95 | 47.4 | 3.45 | 1.58 |
+| ML (LightGBM + Platt) | 810.85 | 57.13 | 1.39 | 0.921 | 1.49 | 36.35 | 26.8 | 95 | 47.4 | 3.46 | 1.58 |
 | Pure Pre-2022 Semi (Cash Swing) | 288.12 | 31.97 | 0.94 | 0.66 | 0.97 | 35.6 | 29.0 | 90 | 52.2 | 2.76 | 1.14 |
 | Baseline (Fixed 20d) | 637.81 | 50.5 | 1.28 | 0.879 | 1.35 | 34.9 | 26.8 | 103 | 45.6 | 3.5 | 1.52 |
 | SMH Buy & Hold | 191.84 | 24.49 | 0.66 | 0.415 | 0.65 | 45.14 | 0.0 | 0 | 0.0 | 0.0 | 0.0 |
@@ -92,10 +92,10 @@
 | Strategy / Benchmark | Total Return (%) | CAGR (%) | Sharpe | Deflated SR Prob | Sortino | Max DD (%) | 100% Cash Days (%) | Trades | Win Rate (%) | Profit Factor | Avg R |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Baseline (SMH Bull Core + Swing) | 1027.92 | 86.34 | 1.71 | 0.954 | 1.71 | 33.17 | 11.2 | 81 | 60.5 | 3.58 | 1.91 |
-| ML (SMH Bull Core + Swing) | 1151.2 | 91.37 | 1.72 | 0.958 | 1.77 | 38.54 | 10.7 | 79 | 58.2 | 3.63 | 2.04 |
+| ML (SMH Bull Core + Swing) | 1138.83 | 90.89 | 1.71 | 0.956 | 1.76 | 38.55 | 10.7 | 78 | 57.7 | 3.63 | 2.06 |
 | Pure Pre-2022 Semi (SMH Bull Core + Swing) | 475.66 | 56.77 | 1.29 | 0.803 | 1.26 | 38.63 | 13.5 | 75 | 62.7 | 3.14 | 1.5 |
 | `Baseline (Adaptive `L_t`)` | 814.61 | 76.57 | 1.67 | 0.948 | 1.71 | 30.95 | 11.2 | 80 | 60.0 | 3.68 | 1.88 |
-| ML (LightGBM + Platt) | 1027.65 | 86.33 | 1.73 | 0.96 | 1.81 | 36.39 | 10.7 | 78 | 57.7 | 3.7 | 2.06 |
+| ML (LightGBM + Platt) | 1036.79 | 86.72 | 1.73 | 0.961 | 1.82 | 36.35 | 10.7 | 78 | 57.7 | 3.71 | 2.06 |
 | Pure Pre-2022 Semi (Cash Swing) | 390.46 | 50.45 | 1.26 | 0.79 | 1.28 | 35.6 | 13.5 | 76 | 61.8 | 3.21 | 1.47 |
 | Baseline (Fixed 20d) | 775.26 | 74.59 | 1.58 | 0.926 | 1.63 | 34.9 | 10.9 | 90 | 52.2 | 3.77 | 1.82 |
 | SMH Buy & Hold | 352.22 | 47.35 | 1.1 | 0.691 | 1.07 | 40.19 | 0.0 | 0 | 0.0 | 0.0 | 0.0 |
@@ -121,8 +121,8 @@
 
 | Year | Total Return (%) | CAGR (%) | Ann. Vol (%) | Sharpe | Sortino | Max Drawdown (%) | 100% Cash Days (%) | Trades | Win Rate (%) | Profit Factor | Avg R |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2022 | -19.89% | -19.96% | 9.3% | -2.56 | -2.04 | -20.10% | 89.6% | 17 | 0.0% | 0.00 | -0.60R |
-| 2023 | +43.77% | +44.18% | 20.5% | 1.65 | 1.72 | -19.46% | 6.0% | 25 | 68.0% | 4.05 | +0.89R |
-| 2024 | +85.13% | +85.13% | 31.4% | 1.97 | 2.19 | -23.47% | 7.5% | 22 | 59.1% | 5.17 | +1.18R |
-| 2025 | +133.63% | +135.22% | 35.1% | 2.51 | 2.84 | -18.68% | 20.4% | 12 | 58.3% | 33.30 | +8.39R |
-| 2026 | +75.04% | +85.17% | 56.2% | 1.32 | 1.32 | -36.39% | 8.7% | 19 | 42.1% | 1.15 | +0.62R |
+| 2022 | -19.89% | -19.96% | 9.4% | -2.56 | -2.04 | -20.10% | 89.6% | 17 | 0.0% | 0.00 | -0.60R |
+| 2023 | +43.93% | +44.35% | 20.5% | 1.66 | 1.72 | -19.30% | 6.0% | 25 | 68.0% | 4.10 | +0.89R |
+| 2024 | +85.54% | +85.54% | 31.4% | 1.97 | 2.22 | -23.38% | 7.5% | 22 | 59.1% | 5.24 | +1.18R |
+| 2025 | +134.64% | +136.25% | 35.2% | 2.51 | 2.84 | -18.82% | 20.4% | 12 | 58.3% | 33.29 | +8.39R |
+| 2026 | +75.14% | +85.27% | 56.2% | 1.32 | 1.32 | -36.35% | 8.7% | 19 | 42.1% | 1.15 | +0.62R |
