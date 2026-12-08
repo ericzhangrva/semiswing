@@ -232,12 +232,102 @@
             <table width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
                 <td align="left" valign="middle">
-                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#1 WDC</span>
-                  <span style="font-size:13px; color:#cbd5e1; margin-left:8px;">Last Close: <strong>$298.83</strong></span>
+                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#1 COHR</span>
+                  <span style="font-size:13px; color:#cbd5e1; margin-left:8px;">Last Close: <strong>$238.95</strong></span>
                 </td>
                 <td align="right" valign="middle">
                   <span style="display:inline-block; padding:3px 10px; background:#38bdf8; color:#082f49; border-radius:999px; font-size:11px; font-weight:800;">
                     PRE-SIZED TICKET #1 (Tier MEDIUM)
+                  </span>
+                </td>
+              </tr>
+            </table>
+          </div>
+
+          <div style="padding:14px 16px;">
+            <!-- Dollar Order Allocation Box -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; margin-bottom:12px;">
+              <tr>
+                <td width="50%" valign="top" style="padding:10px 14px; border-right:1px solid #bae6fd;">
+                  <div style="font-size:11px; color:#0369a1; font-weight:700; text-transform:uppercase;">Order (Using Settled Cash: $10,000)</div>
+                  <div style="font-size:18px; font-weight:800; color:#0c4a6e; margin-top:2px;">
+                    BUY $0.00
+                  </div>
+                  <div style="font-size:12px; color:#0284c7;">
+                    ~0.000 shares @ $238.95 (Max Risk: -$0)
+                  </div>
+                </td>
+                <td width="50%" valign="top" style="padding:10px 14px;">
+                  <div style="font-size:11px; color:#0369a1; font-weight:700; text-transform:uppercase;">Order (With ETF Rotation: $10,000)</div>
+                  <div style="font-size:18px; font-weight:800; color:#0c4a6e; margin-top:2px;">
+                    BUY $0.00
+                  </div>
+                  <div style="font-size:12px; color:#0284c7;">
+                    ~0.000 shares @ $238.95 (Max Risk: -$0)
+                  </div>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Stop Loss, Profit Target, & Model Score Row -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:10px;">
+              <tr>
+                <td width="33%" valign="top" style="padding-right:6px;">
+                  <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:6px; padding:8px 10px;">
+                    <div style="font-size:10px; color:#991b1b; font-weight:700; text-transform:uppercase;">Hard Stop-Loss</div>
+                    <div style="font-size:14px; font-weight:700; color:#dc2626; margin-top:2px;">
+                       $203.11 <span style="font-size:11px; font-weight:600;">(-15.0%)</span>
+                    </div>
+                  </div>
+                </td>
+                <td width="34%" valign="top" style="padding:0 3px;">
+                  <div style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:8px 10px;">
+                    <div style="font-size:10px; color:#166534; font-weight:700; text-transform:uppercase;">Profit Target (TP1)</div>
+                    <div style="font-size:14px; font-weight:700; color:#15803d; margin-top:2px;">
+                      $375.84 <span style="font-size:11px; font-weight:600;">(+57.3%)</span>
+                    </div>
+                  </div>
+                </td>
+                <td width="33%" valign="top" style="padding-left:6px;">
+                  <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:8px 10px;">
+                    <div style="font-size:10px; color:#475569; font-weight:700; text-transform:uppercase;">
+                      <span class="metric-tip tip-right">ML Score &amp; RS<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Composite conviction score combining Platt-calibrated win probability P(TP1 before Stop) with 20-day beta-neutral residual momentum percentile rank across the active universe.</span></span>
+                    </div>
+                    <div style="font-size:14px; font-weight:700; color:#0f172a; margin-top:2px;">
+                      44.8% <span style="font-size:11px; color:#64748b;">(RS 100th)</span>
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Order Execution & Gap-Up Protection -->
+            <div style="font-size:12px; color:#0369a1; background:#f0f9ff; border:1px solid #bae6fd; border-radius:6px; padding:7px 12px; margin-bottom:10px; line-height:1.45;">
+              <div><strong>Order Execution:</strong> Market on Open (MOO) or Limit &le; <strong>$248.51</strong></div>
+              <div style="font-size:11px; color:#0284c7; margin-top:2px;">
+                <strong>Gap-Up Protection:</strong> Max chasing ceiling is <strong>$248.51</strong> (+4.0% max). If stock opens above $248.51 at 09:30 ET, skip/cancel order.
+              </div>
+            </div>
+
+            <!-- Trigger Condition & Top SHAP Drivers -->
+            <div style="font-size:12px; color:#334155; background:#f8fafc; border-radius:6px; padding:8px 12px; line-height:1.45;">
+              <div><strong>Entry Condition:</strong> PASSES ALL STOCK GATES (Waiting only on SMH regime_on) &nbsp;|&nbsp; <strong>Max Hold:</strong> 25 trading days &nbsp;|&nbsp; <strong>Earnings:</strong> 41d</div>
+              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.041) | <span class="metric-tip tip-left">rs_rank<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Cross-sectional percentile rank [0.0, 1.0] of 20-day residual momentum across the active tradeable universe.</span></span>=1.00 (+0.017) | <span class="metric-tip">resid_mom_60<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">60-day idiosyncratic residual momentum relative to SMH after stripping market beta. Confirms stock-specific momentum decoupled from sector drift.</span></span>=0.25 (+0.013) | <span class="metric-tip tip-right">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.011) | <span class="metric-tip tip-right">ema50_slope<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">5-day rate of change of the 50-day exponential moving average (EMA50).</span></span>=-0.10 (+0.006)</code></div>
+            </div>
+          </div>
+        </div>
+        
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:10px; overflow:visible; margin-bottom:14px;">
+          <div style="background:#1e293b; color:#ffffff; padding:10px 16px; border-top-left-radius:9px; border-top-right-radius:9px;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="left" valign="middle">
+                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#2 WDC</span>
+                  <span style="font-size:13px; color:#cbd5e1; margin-left:8px;">Last Close: <strong>$298.83</strong></span>
+                </td>
+                <td align="right" valign="middle">
+                  <span style="display:inline-block; padding:3px 10px; background:#38bdf8; color:#082f49; border-radius:999px; font-size:11px; font-weight:800;">
+                    PRE-SIZED TICKET #2 (Tier HIGH)
                   </span>
                 </td>
               </tr>
@@ -294,7 +384,7 @@
                       <span class="metric-tip tip-right">ML Score &amp; RS<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Composite conviction score combining Platt-calibrated win probability P(TP1 before Stop) with 20-day beta-neutral residual momentum percentile rank across the active universe.</span></span>
                     </div>
                     <div style="font-size:14px; font-weight:700; color:#0f172a; margin-top:2px;">
-                      45.2% <span style="font-size:11px; color:#64748b;">(RS 98th)</span>
+                      46.1% <span style="font-size:11px; color:#64748b;">(RS 98th)</span>
                     </div>
                   </div>
                 </td>
@@ -312,7 +402,7 @@
             <!-- Trigger Condition & Top SHAP Drivers -->
             <div style="font-size:12px; color:#334155; background:#f8fafc; border-radius:6px; padding:8px 12px; line-height:1.45;">
               <div><strong>Entry Condition:</strong> PASSES ALL STOCK GATES (Waiting only on SMH regime_on) &nbsp;|&nbsp; <strong>Max Hold:</strong> 25 trading days &nbsp;|&nbsp; <strong>Earnings:</strong> 37d</div>
-              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.042) | <span class="metric-tip tip-left">ema50_slope<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">5-day rate of change of the 50-day exponential moving average (EMA50).</span></span>=-0.56 (+0.023) | <span class="metric-tip">rs_rank<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Cross-sectional percentile rank [0.0, 1.0] of 20-day residual momentum across the active tradeable universe.</span></span>=0.98 (+0.013) | <span class="metric-tip tip-right">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.009) | <span class="metric-tip tip-right">slope_t_norm_40d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">40-day intermediate-horizon normalized OLS t-statistic measuring intermediate trend persistence.</span></span>=-3.24 (+0.009)</code></div>
+              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.044) | <span class="metric-tip tip-left">ema50_slope<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">5-day rate of change of the 50-day exponential moving average (EMA50).</span></span>=-0.56 (+0.023) | <span class="metric-tip">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.016) | <span class="metric-tip tip-right">rs_rank<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Cross-sectional percentile rank [0.0, 1.0] of 20-day residual momentum across the active tradeable universe.</span></span>=0.98 (+0.015) | <span class="metric-tip tip-right">slope_t_norm_40d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">40-day intermediate-horizon normalized OLS t-statistic measuring intermediate trend persistence.</span></span>=-3.24 (+0.004)</code></div>
             </div>
           </div>
         </div>
@@ -322,12 +412,12 @@
             <table width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
                 <td align="left" valign="middle">
-                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#2 P</span>
+                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#3 P</span>
                   <span style="font-size:13px; color:#cbd5e1; margin-left:8px;">Last Close: <strong>$108.20</strong></span>
                 </td>
                 <td align="right" valign="middle">
                   <span style="display:inline-block; padding:3px 10px; background:#38bdf8; color:#082f49; border-radius:999px; font-size:11px; font-weight:800;">
-                    PRE-SIZED TICKET #2 (Tier HIGH)
+                    PRE-SIZED TICKET #3 (Tier HIGH)
                   </span>
                 </td>
               </tr>
@@ -384,7 +474,7 @@
                       <span class="metric-tip tip-right">ML Score &amp; RS<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Composite conviction score combining Platt-calibrated win probability P(TP1 before Stop) with 20-day beta-neutral residual momentum percentile rank across the active universe.</span></span>
                     </div>
                     <div style="font-size:14px; font-weight:700; color:#0f172a; margin-top:2px;">
-                      49.5% <span style="font-size:11px; color:#64748b;">(RS 92th)</span>
+                      49.4% <span style="font-size:11px; color:#64748b;">(RS 92th)</span>
                     </div>
                   </div>
                 </td>
@@ -402,7 +492,7 @@
             <!-- Trigger Condition & Top SHAP Drivers -->
             <div style="font-size:12px; color:#334155; background:#f8fafc; border-radius:6px; padding:8px 12px; line-height:1.45;">
               <div><strong>Entry Condition:</strong> PASSES ALL STOCK GATES (Waiting only on SMH regime_on) &nbsp;|&nbsp; <strong>Max Hold:</strong> 25 trading days &nbsp;|&nbsp; <strong>Earnings:</strong> 56d</div>
-              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">resid_mom_60<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">60-day idiosyncratic residual momentum relative to SMH after stripping market beta. Confirms stock-specific momentum decoupled from sector drift.</span></span>=0.39 (+0.054) | <span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.051) | <span class="metric-tip">slope_t_norm_40d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">40-day intermediate-horizon normalized OLS t-statistic measuring intermediate trend persistence.</span></span>=-3.33 (-0.035) | <span class="metric-tip tip-right">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.027) | <span class="metric-tip tip-right">ema50_slope<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">5-day rate of change of the 50-day exponential moving average (EMA50).</span></span>=-0.25 (+0.012)</code></div>
+              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">resid_mom_60<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">60-day idiosyncratic residual momentum relative to SMH after stripping market beta. Confirms stock-specific momentum decoupled from sector drift.</span></span>=0.39 (+0.054) | <span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.051) | <span class="metric-tip">slope_t_norm_40d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">40-day intermediate-horizon normalized OLS t-statistic measuring intermediate trend persistence.</span></span>=-3.33 (-0.035) | <span class="metric-tip tip-right">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.023) | <span class="metric-tip tip-right">slope_r2_20d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day regression R^2 in [0, 1] measuring trend linearity and absence of whipsaw.</span></span>=0.09 (+0.007)</code></div>
             </div>
           </div>
         </div>
@@ -412,12 +502,12 @@
             <table width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
                 <td align="left" valign="middle">
-                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#3 MPWR</span>
+                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#4 MPWR</span>
                   <span style="font-size:13px; color:#cbd5e1; margin-left:8px;">Last Close: <strong>$1,307.28</strong></span>
                 </td>
                 <td align="right" valign="middle">
                   <span style="display:inline-block; padding:3px 10px; background:#38bdf8; color:#082f49; border-radius:999px; font-size:11px; font-weight:800;">
-                    PRE-SIZED TICKET #3 (Tier HIGH)
+                    PRE-SIZED TICKET #4 (Tier HIGH)
                   </span>
                 </td>
               </tr>
@@ -492,97 +582,7 @@
             <!-- Trigger Condition & Top SHAP Drivers -->
             <div style="font-size:12px; color:#334155; background:#f8fafc; border-radius:6px; padding:8px 12px; line-height:1.45;">
               <div><strong>Entry Condition:</strong> PASSES ALL STOCK GATES (Waiting only on SMH regime_on) &nbsp;|&nbsp; <strong>Max Hold:</strong> 25 trading days &nbsp;|&nbsp; <strong>Earnings:</strong> 42d</div>
-              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">resid_mom_60<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">60-day idiosyncratic residual momentum relative to SMH after stripping market beta. Confirms stock-specific momentum decoupled from sector drift.</span></span>=0.37 (+0.098) | <span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.052) | <span class="metric-tip">vol_compress<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Realized volatility compression ratio (RV_10d / RV_60d). Values < 0.70 indicate price coiling prior to directional breakout.</span></span>=1.47 (-0.019) | <span class="metric-tip tip-right">skew_idx<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">CBOE SKEW Index 60-day z-score. Elevated values (> +1.5) indicate institutional tail-risk hedging and out-of-the-money put demand.</span></span>=-0.29 (-0.010) | <span class="metric-tip tip-right">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.010)</code></div>
-            </div>
-          </div>
-        </div>
-        
-        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:10px; overflow:visible; margin-bottom:14px;">
-          <div style="background:#1e293b; color:#ffffff; padding:10px 16px; border-top-left-radius:9px; border-top-right-radius:9px;">
-            <table width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr>
-                <td align="left" valign="middle">
-                  <span style="font-size:17px; font-weight:800; letter-spacing:0.3px;">#4 COHR</span>
-                  <span style="font-size:13px; color:#cbd5e1; margin-left:8px;">Last Close: <strong>$238.95</strong></span>
-                </td>
-                <td align="right" valign="middle">
-                  <span style="display:inline-block; padding:3px 10px; background:#38bdf8; color:#082f49; border-radius:999px; font-size:11px; font-weight:800;">
-                    PRE-SIZED TICKET #4 (Tier WATCH)
-                  </span>
-                </td>
-              </tr>
-            </table>
-          </div>
-
-          <div style="padding:14px 16px;">
-            <!-- Dollar Order Allocation Box -->
-            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; margin-bottom:12px;">
-              <tr>
-                <td width="50%" valign="top" style="padding:10px 14px; border-right:1px solid #bae6fd;">
-                  <div style="font-size:11px; color:#0369a1; font-weight:700; text-transform:uppercase;">Order (Using Settled Cash: $10,000)</div>
-                  <div style="font-size:18px; font-weight:800; color:#0c4a6e; margin-top:2px;">
-                    BUY $0.00
-                  </div>
-                  <div style="font-size:12px; color:#0284c7;">
-                    ~0.000 shares @ $238.95 (Max Risk: -$0)
-                  </div>
-                </td>
-                <td width="50%" valign="top" style="padding:10px 14px;">
-                  <div style="font-size:11px; color:#0369a1; font-weight:700; text-transform:uppercase;">Order (With ETF Rotation: $10,000)</div>
-                  <div style="font-size:18px; font-weight:800; color:#0c4a6e; margin-top:2px;">
-                    BUY $0.00
-                  </div>
-                  <div style="font-size:12px; color:#0284c7;">
-                    ~0.000 shares @ $238.95 (Max Risk: -$0)
-                  </div>
-                </td>
-              </tr>
-            </table>
-
-            <!-- Stop Loss, Profit Target, & Model Score Row -->
-            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:10px;">
-              <tr>
-                <td width="33%" valign="top" style="padding-right:6px;">
-                  <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:6px; padding:8px 10px;">
-                    <div style="font-size:10px; color:#991b1b; font-weight:700; text-transform:uppercase;">Hard Stop-Loss</div>
-                    <div style="font-size:14px; font-weight:700; color:#dc2626; margin-top:2px;">
-                       $203.11 <span style="font-size:11px; font-weight:600;">(-15.0%)</span>
-                    </div>
-                  </div>
-                </td>
-                <td width="34%" valign="top" style="padding:0 3px;">
-                  <div style="background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:8px 10px;">
-                    <div style="font-size:10px; color:#166534; font-weight:700; text-transform:uppercase;">Profit Target (TP1)</div>
-                    <div style="font-size:14px; font-weight:700; color:#15803d; margin-top:2px;">
-                      $375.84 <span style="font-size:11px; font-weight:600;">(+57.3%)</span>
-                    </div>
-                  </div>
-                </td>
-                <td width="33%" valign="top" style="padding-left:6px;">
-                  <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:8px 10px;">
-                    <div style="font-size:10px; color:#475569; font-weight:700; text-transform:uppercase;">
-                      <span class="metric-tip tip-right">ML Score &amp; RS<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Composite conviction score combining Platt-calibrated win probability P(TP1 before Stop) with 20-day beta-neutral residual momentum percentile rank across the active universe.</span></span>
-                    </div>
-                    <div style="font-size:14px; font-weight:700; color:#0f172a; margin-top:2px;">
-                      43.6% <span style="font-size:11px; color:#64748b;">(RS 100th)</span>
-                    </div>
-                  </div>
-                </td>
-              </tr>
-            </table>
-
-            <!-- Order Execution & Gap-Up Protection -->
-            <div style="font-size:12px; color:#0369a1; background:#f0f9ff; border:1px solid #bae6fd; border-radius:6px; padding:7px 12px; margin-bottom:10px; line-height:1.45;">
-              <div><strong>Order Execution:</strong> Market on Open (MOO) or Limit &le; <strong>$248.51</strong></div>
-              <div style="font-size:11px; color:#0284c7; margin-top:2px;">
-                <strong>Gap-Up Protection:</strong> Max chasing ceiling is <strong>$248.51</strong> (+4.0% max). If stock opens above $248.51 at 09:30 ET, skip/cancel order.
-              </div>
-            </div>
-
-            <!-- Trigger Condition & Top SHAP Drivers -->
-            <div style="font-size:12px; color:#334155; background:#f8fafc; border-radius:6px; padding:8px 12px; line-height:1.45;">
-              <div><strong>Entry Condition:</strong> Waiting: regime_on=OFF (SMH pullback), ml_prob=0.44<0.44 &nbsp;|&nbsp; <strong>Max Hold:</strong> 25 trading days &nbsp;|&nbsp; <strong>Earnings:</strong> 41d</div>
-              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.041) | <span class="metric-tip tip-left">rs_rank<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Cross-sectional percentile rank [0.0, 1.0] of 20-day residual momentum across the active tradeable universe.</span></span>=1.00 (+0.016) | <span class="metric-tip">skew_idx<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">CBOE SKEW Index 60-day z-score. Elevated values (> +1.5) indicate institutional tail-risk hedging and out-of-the-money put demand.</span></span>=-0.29 (-0.008) | <span class="metric-tip tip-right">resid_mom_60<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">60-day idiosyncratic residual momentum relative to SMH after stripping market beta. Confirms stock-specific momentum decoupled from sector drift.</span></span>=0.25 (+0.008) | <span class="metric-tip tip-right">slope_t_norm_40d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">40-day intermediate-horizon normalized OLS t-statistic measuring intermediate trend persistence.</span></span>=-0.47 (-0.008)</code></div>
+              <div style="margin-top:4px; color:#475569;"><strong>Top Model Drivers (SHAP):</strong> <code><span class="metric-tip tip-left">resid_mom_60<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">60-day idiosyncratic residual momentum relative to SMH after stripping market beta. Confirms stock-specific momentum decoupled from sector drift.</span></span>=0.37 (+0.090) | <span class="metric-tip tip-left">vix_ts<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Volatility term structure ratio (VIX / VIX3M). Values < 1.0 confirm normal contango (calm regime); >= 1.0 indicates backwardation (near-term panic).</span></span>=0.98 (+0.056) | <span class="metric-tip">vol_compress<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">Realized volatility compression ratio (RV_10d / RV_60d). Values < 0.70 indicate price coiling prior to directional breakout.</span></span>=1.47 (-0.016) | <span class="metric-tip tip-right">sector_rs<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day relative strength of SMH vs SPY: Delta%20d(SMH) - Delta%20d(SPY). Positive values confirm semiconductor sector leadership.</span></span>=-0.09 (+0.012) | <span class="metric-tip tip-right">slope_r2_20d<sup class="metric-tip-sup">ⓘ</sup><span class="metric-tip-popup" role="tooltip">20-day regression R^2 in [0, 1] measuring trend linearity and absence of whipsaw.</span></span>=0.03 (+0.009)</code></div>
             </div>
           </div>
         </div>
@@ -601,7 +601,7 @@
 
         <!-- Footer -->
         <div style="max-width:680px; width:100%; text-align:center; padding:20px 0 28px 0; font-size:12px; color:#64748b; border-top:1px solid #cbd5e1; margin-top:20px;">
-          SemiSwing &bull; Semiconductor &amp; AI Momentum Strategy &bull; Report Created: 2026-12-07 18:39:33 EST
+          SemiSwing &bull; Semiconductor &amp; AI Momentum Strategy &bull; Report Created: 2026-12-07 19:15:14 EST
         </div>
       </td>
     </tr>
