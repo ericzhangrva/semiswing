@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T21:44:02.851970+00:00",
+  "generated_at": "2026-12-08T22:13:15.285285+00:00",
   "source_sha256": "caff8647280c4f42ed14494d032ed8136de61524c5bc8c7cd83c763b95b3eb84",
   "trial_count_k": 14,
   "all_gates_pass": false,
@@ -9,160 +9,160 @@
   "gates_smh_core": [
     {
       "Gate": "Gate 1: Modern AI Era Sharpe >= 1.60 (2023-2026)",
-      "Value": "1.76",
+      "Value": "1.72",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)",
-      "Value": "0.965",
+      "Value": "0.958",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 3: Profit Factor >= 2.00 (Gross Payoff Asymmetry)",
-      "Value": "AI: 3.64 | OOS: 3.44",
+      "Value": "AI: 3.63 | OOS: 3.41",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)",
-      "Value": "38.48%",
+      "Value": "38.54%",
       "Status": "FAIL"
     },
     {
       "Gate": "Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)",
-      "Value": "38.48%",
+      "Value": "38.54%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 5: Full OOS Sharpe >= 1.20 (2022-2026 Full Cycle)",
-      "Value": "1.43",
+      "Value": "1.38",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 6: 2022 Bear Stress (Ret >= -40%, DD <= 40%, Cash >= 80%)",
-      "Value": "Ret: -19.4% | DD: 19.6% | Cash: 89.6%",
+      "Value": "Ret: -19.8% | DD: 20.0% | Cash: 89.6%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)",
-      "Value": "BSS: 0.0411 | SR Lift: +0.10 | Sortino Lift: +0.14 | CAGR Lift: +12.7% | DD Red: -5.3%",
+      "Value": "BSS: 0.0393 | SR Lift: +0.02 | Sortino Lift: +0.06 | CAGR Lift: +5.2% | DD Red: -5.4%",
       "Status": "PASS"
     }
   ],
   "gates_cash_swing": [
     {
       "Gate": "Gate 1: Modern AI Era Sharpe >= 1.50 (2023-2026)",
-      "Value": "1.74",
+      "Value": "1.72",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)",
-      "Value": "0.962",
+      "Value": "0.960",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 3: Profit Factor >= 1.50 (Gross Payoff Asymmetry)",
-      "Value": "AI: 3.73 | OOS: 3.49",
+      "Value": "AI: 3.70 | OOS: 3.45",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)",
-      "Value": "36.07%",
+      "Value": "36.37%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)",
-      "Value": "36.07%",
+      "Value": "36.37%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 5: Full OOS Sharpe >= 1.00 (2022-2026 Full Cycle)",
-      "Value": "1.40",
+      "Value": "1.38",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 6: 2022 Bear Stress (Ret >= -25%, DD <= 25%, Cash >= 80%)",
-      "Value": "Ret: -19.4% | DD: 19.6% | Cash: 89.6%",
+      "Value": "Ret: -19.9% | DD: 20.1% | Cash: 89.6%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)",
-      "Value": "BSS: 0.0411 | SR Lift: +0.17 | Sortino Lift: +0.19 | CAGR Lift: +17.4% | DD Red: -5.1%",
+      "Value": "BSS: 0.0393 | SR Lift: +0.05 | Sortino Lift: +0.11 | CAGR Lift: +9.8% | DD Red: -5.4%",
       "Status": "PASS"
     }
   ],
   "metrics": {
     "ml_smh_core": {
-      "total_return_pct": 1266.9,
-      "cagr_pct": 94.97,
-      "vol_pct": 39.94,
-      "vol": 39.94,
-      "sharpe": 1.76,
-      "deflated_sharpe_prob": 0.965,
-      "sortino": 1.8,
-      "max_dd_pct": 38.48,
+      "total_return_pct": 1157.78,
+      "cagr_pct": 90.88,
+      "vol_pct": 39.69,
+      "vol": 39.69,
+      "sharpe": 1.72,
+      "deflated_sharpe_prob": 0.958,
+      "sortino": 1.76,
+      "max_dd_pct": 38.54,
       "cash_days_pct": 11.2,
-      "trades": 78,
-      "win_rate_pct": 53.8,
-      "profit_factor": 3.64,
-      "avg_r": 2.07,
-      "profit_factor_winsor": 1.69,
-      "avg_r_winsor": 0.92
+      "trades": 79,
+      "win_rate_pct": 58.2,
+      "profit_factor": 3.63,
+      "avg_r": 2.04,
+      "profit_factor_winsor": 1.71,
+      "avg_r_winsor": 0.9
     },
     "base_smh_core": {
-      "total_return_pct": 949.29,
-      "cagr_pct": 82.24,
-      "vol_pct": 37.83,
-      "vol": 37.83,
-      "sharpe": 1.66,
-      "deflated_sharpe_prob": 0.945,
-      "sortino": 1.66,
+      "total_return_pct": 1029.05,
+      "cagr_pct": 85.69,
+      "vol_pct": 38.06,
+      "vol": 38.06,
+      "sharpe": 1.7,
+      "deflated_sharpe_prob": 0.954,
+      "sortino": 1.7,
       "max_dd_pct": 33.17,
-      "cash_days_pct": 11.1,
-      "trades": 82,
-      "win_rate_pct": 57.3,
-      "profit_factor": 3.46,
-      "avg_r": 1.8,
-      "profit_factor_winsor": 1.85,
-      "avg_r_winsor": 0.89
+      "cash_days_pct": 11.8,
+      "trades": 81,
+      "win_rate_pct": 60.5,
+      "profit_factor": 3.58,
+      "avg_r": 1.91,
+      "profit_factor_winsor": 1.92,
+      "avg_r_winsor": 0.99
     },
     "ml_cash_swing": {
-      "total_return_pct": 1074.84,
-      "cagr_pct": 87.58,
-      "vol_pct": 37.76,
-      "vol": 37.76,
-      "sharpe": 1.74,
-      "deflated_sharpe_prob": 0.962,
-      "sortino": 1.79,
-      "max_dd_pct": 36.07,
+      "total_return_pct": 1032.7,
+      "cagr_pct": 85.84,
+      "vol_pct": 37.48,
+      "vol": 37.48,
+      "sharpe": 1.72,
+      "deflated_sharpe_prob": 0.96,
+      "sortino": 1.81,
+      "max_dd_pct": 36.37,
       "cash_days_pct": 11.2,
-      "trades": 77,
-      "win_rate_pct": 54.5,
-      "profit_factor": 3.73,
-      "avg_r": 2.11,
-      "profit_factor_winsor": 1.72,
-      "avg_r_winsor": 0.94
+      "trades": 78,
+      "win_rate_pct": 57.7,
+      "profit_factor": 3.7,
+      "avg_r": 2.06,
+      "profit_factor_winsor": 1.73,
+      "avg_r_winsor": 0.91
     },
     "base_cash_swing": {
-      "total_return_pct": 701.86,
-      "cagr_pct": 70.15,
-      "vol_pct": 34.91,
-      "vol": 34.91,
-      "sharpe": 1.57,
-      "deflated_sharpe_prob": 0.925,
-      "sortino": 1.6,
+      "total_return_pct": 815.53,
+      "cagr_pct": 76.01,
+      "vol_pct": 35.0,
+      "vol": 35.0,
+      "sharpe": 1.67,
+      "deflated_sharpe_prob": 0.948,
+      "sortino": 1.7,
       "max_dd_pct": 30.95,
-      "cash_days_pct": 11.1,
-      "trades": 81,
-      "win_rate_pct": 56.8,
-      "profit_factor": 3.54,
-      "avg_r": 1.77,
-      "profit_factor_winsor": 1.87,
-      "avg_r_winsor": 0.85
+      "cash_days_pct": 11.8,
+      "trades": 80,
+      "win_rate_pct": 60.0,
+      "profit_factor": 3.68,
+      "avg_r": 1.88,
+      "profit_factor_winsor": 1.95,
+      "avg_r_winsor": 0.95
     }
   },
   "cal_stats": {
-    "brier_raw": 0.2397,
-    "brier_calibrated": 0.2397,
-    "brier_skill_score": 0.0411
+    "brier_raw": 0.2402,
+    "brier_calibrated": 0.2402,
+    "brier_skill_score": 0.0393
   }
 }
