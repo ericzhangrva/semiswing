@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T04:42:16.119176+00:00",
+  "generated_at": "2026-12-16T04:58:34.841541+00:00",
   "source_sha256": "caff8647280c4f42ed14494d032ed8136de61524c5bc8c7cd83c763b95b3eb84",
   "trial_count_k": 14,
   "all_gates_pass": false,
@@ -9,32 +9,32 @@
   "gates_smh_core": [
     {
       "Gate": "Gate 1: Modern AI Era Sharpe >= 1.60 (2023-2026)",
-      "Value": "1.70",
+      "Value": "1.71",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 2: Deflated Sharpe Probability >= 0.95 (K=14 trials)",
-      "Value": "0.956",
+      "Value": "0.958",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 3: Profit Factor >= 2.00 (Gross Payoff Asymmetry)",
-      "Value": "AI: 3.62 | OOS: 3.40",
+      "Value": "AI: 3.63 | OOS: 3.41",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)",
-      "Value": "38.55%",
+      "Value": "38.57%",
       "Status": "FAIL"
     },
     {
       "Gate": "Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)",
-      "Value": "38.55%",
+      "Value": "38.57%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 5: Full OOS Sharpe >= 1.20 (2022-2026 Full Cycle)",
-      "Value": "1.37",
+      "Value": "1.38",
       "Status": "PASS"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "Gate": "Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)",
-      "Value": "BSS: 0.0392 | SR Lift: +0.00 | Sortino Lift: +0.04 | CAGR Lift: +4.2% | DD Red: -5.4%",
+      "Value": "BSS: 0.0393 | SR Lift: +0.01 | Sortino Lift: +0.05 | CAGR Lift: +5.2% | DD Red: -5.4%",
       "Status": "PASS"
     }
   ],
@@ -61,17 +61,17 @@
     },
     {
       "Gate": "Gate 3: Profit Factor >= 1.50 (Gross Payoff Asymmetry)",
-      "Value": "AI: 3.70 | OOS: 3.45",
+      "Value": "AI: 3.70 | OOS: 3.46",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)",
-      "Value": "36.40%",
+      "Value": "36.41%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)",
-      "Value": "36.40%",
+      "Value": "36.41%",
       "Status": "PASS"
     },
     {
@@ -86,27 +86,27 @@
     },
     {
       "Gate": "Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)",
-      "Value": "BSS: 0.0392 | SR Lift: +0.06 | Sortino Lift: +0.09 | CAGR Lift: +9.7% | DD Red: -5.4%",
+      "Value": "BSS: 0.0393 | SR Lift: +0.06 | Sortino Lift: +0.10 | CAGR Lift: +9.8% | DD Red: -5.5%",
       "Status": "PASS"
     }
   ],
   "metrics": {
     "ml_smh_core": {
-      "total_return_pct": 1133.85,
-      "cagr_pct": 89.45,
-      "vol_pct": 39.63,
-      "vol": 39.63,
-      "sharpe": 1.7,
-      "deflated_sharpe_prob": 0.956,
-      "sortino": 1.74,
-      "max_dd_pct": 38.55,
+      "total_return_pct": 1158.7,
+      "cagr_pct": 90.41,
+      "vol_pct": 39.62,
+      "vol": 39.62,
+      "sharpe": 1.71,
+      "deflated_sharpe_prob": 0.958,
+      "sortino": 1.75,
+      "max_dd_pct": 38.57,
       "cash_days_pct": 11.6,
-      "trades": 78,
-      "win_rate_pct": 57.7,
-      "profit_factor": 3.62,
-      "avg_r": 2.06,
+      "trades": 79,
+      "win_rate_pct": 58.2,
+      "profit_factor": 3.63,
+      "avg_r": 2.04,
       "profit_factor_winsor": 1.72,
-      "avg_r_winsor": 0.91
+      "avg_r_winsor": 0.9
     },
     "base_smh_core": {
       "total_return_pct": 1029.82,
@@ -126,14 +126,14 @@
       "avg_r_winsor": 0.99
     },
     "ml_cash_swing": {
-      "total_return_pct": 1030.75,
-      "cagr_pct": 85.29,
-      "vol_pct": 37.4,
-      "vol": 37.4,
+      "total_return_pct": 1034.54,
+      "cagr_pct": 85.45,
+      "vol_pct": 37.41,
+      "vol": 37.41,
       "sharpe": 1.72,
       "deflated_sharpe_prob": 0.96,
-      "sortino": 1.79,
-      "max_dd_pct": 36.4,
+      "sortino": 1.8,
+      "max_dd_pct": 36.41,
       "cash_days_pct": 11.6,
       "trades": 78,
       "win_rate_pct": 57.7,
@@ -143,7 +143,7 @@
       "avg_r_winsor": 0.91
     },
     "base_cash_swing": {
-      "total_return_pct": 816.15,
+      "total_return_pct": 816.16,
       "cagr_pct": 75.64,
       "vol_pct": 34.93,
       "vol": 34.93,
@@ -163,6 +163,6 @@
   "cal_stats": {
     "brier_raw": 0.2402,
     "brier_calibrated": 0.2402,
-    "brier_skill_score": 0.0392
+    "brier_skill_score": 0.0393
   }
 }
