@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T17:29:50.993490+00:00",
+  "generated_at": "2026-12-22T17:51:22.949485+00:00",
   "source_sha256": "caff8647280c4f42ed14494d032ed8136de61524c5bc8c7cd83c763b95b3eb84",
   "trial_count_k": 14,
   "all_gates_pass": false,
@@ -24,12 +24,12 @@
     },
     {
       "Gate": "Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)",
-      "Value": "38.59%",
+      "Value": "38.58%",
       "Status": "FAIL"
     },
     {
       "Gate": "Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)",
-      "Value": "38.59%",
+      "Value": "38.58%",
       "Status": "PASS"
     },
     {
@@ -66,12 +66,12 @@
     },
     {
       "Gate": "Gate 4a: Modern AI Era Max DD <= 38.0% (vs SMH 40.2%)",
-      "Value": "36.44%",
+      "Value": "36.39%",
       "Status": "PASS"
     },
     {
       "Gate": "Gate 4b: Full OOS Max DD <= 40.0% (vs SMH 45.1%)",
-      "Value": "36.44%",
+      "Value": "36.39%",
       "Status": "PASS"
     },
     {
@@ -86,20 +86,20 @@
     },
     {
       "Gate": "Gate 7: ML Alpha Dominance & Calibration (BSS > 0.02 & SR Lift >= +0.05 or Sortino Lift >= +0.02 or CAGR Lift >= +3.0% or DD Red >= 1.5%)",
-      "Value": "BSS: 0.0393 | SR Lift: +0.06 | Sortino Lift: +0.11 | CAGR Lift: +10.0% | DD Red: -5.5%",
+      "Value": "BSS: 0.0393 | SR Lift: +0.06 | Sortino Lift: +0.11 | CAGR Lift: +9.8% | DD Red: -5.4%",
       "Status": "PASS"
     }
   ],
   "metrics": {
     "ml_smh_core": {
-      "total_return_pct": 1142.14,
-      "cagr_pct": 89.04,
-      "vol_pct": 39.55,
-      "vol": 39.55,
+      "total_return_pct": 1140.65,
+      "cagr_pct": 88.99,
+      "vol_pct": 39.54,
+      "vol": 39.54,
       "sharpe": 1.7,
       "deflated_sharpe_prob": 0.956,
       "sortino": 1.74,
-      "max_dd_pct": 38.59,
+      "max_dd_pct": 38.58,
       "cash_days_pct": 12.1,
       "trades": 78,
       "win_rate_pct": 57.7,
@@ -126,14 +126,14 @@
       "avg_r_winsor": 0.99
     },
     "ml_cash_swing": {
-      "total_return_pct": 1041.22,
-      "cagr_pct": 85.04,
+      "total_return_pct": 1037.99,
+      "cagr_pct": 84.9,
       "vol_pct": 37.31,
       "vol": 37.31,
       "sharpe": 1.72,
       "deflated_sharpe_prob": 0.961,
       "sortino": 1.8,
-      "max_dd_pct": 36.44,
+      "max_dd_pct": 36.39,
       "cash_days_pct": 12.1,
       "trades": 78,
       "win_rate_pct": 57.7,
